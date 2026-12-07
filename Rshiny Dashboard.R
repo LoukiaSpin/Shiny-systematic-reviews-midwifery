@@ -555,7 +555,7 @@ server <- function(input, output, session) {
             plot.caption= element_text(size = 12, family = "Arial", hjust = 0),
             axis.title = element_text(size = 12, face = "bold", family = "Arial"),
             axis.text.x = element_text(size = 12, family = "Arial"),
-            axis.text.y = element_text(size = 12, family = "Arial", face = ifelse(rev(unlist(data_various[!duplicated(data_various$variable), 5])) == "Critical", "bold", "plain")),
+            axis.text.y = element_text(size = 12, family = "Arial", face = ifelse(rev(unlist(amstardomains_tab()[!duplicated(amstardomains_tab()$variable), 5])) == "Critical", "bold", "plain")),
             strip.text = element_text(size = 12, face = "bold", family = "Arial"),
             legend.position = "bottom",
             legend.title = element_text(size = 12, face = "bold", family = "Arial"),
